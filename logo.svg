@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="title desc">
+  <title id="title">AlphaGEO — геодезическое оборудование</title>
+  <desc id="desc">Фирменный логотип AlphaGEO с геодезическим символом</desc>
+  <g transform="translate(8 8)">
+    <rect x="0" y="0" width="104" height="104" rx="24" fill="#c8202f"/>
+    <circle cx="52" cy="43" r="24" fill="none" stroke="#fff" stroke-width="5"/>
+    <circle cx="52" cy="43" r="8" fill="#fff"/>
+    <path d="M52 16V5M52 70V58M25 43H13M91 43H79M32 24L24 16M72 62L80 70M72 24L80 16M32 62L24 70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 54L28 96M52 54L76 96M52 54V98" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M34 85H70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="69" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="800" letter-spacing="-2" fill="#20242b">Alpha<tspan fill="#c8202f">GEO</tspan></text>
+  <text x="135" y="96" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" fill="#68717d">ГЕОДЕЗИЧЕСКОЕ ОБОРУДОВАНИЕ</text>
+</svg>
